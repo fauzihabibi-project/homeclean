@@ -22,6 +22,6 @@ export default function SiteHeader() {
       <Link className={othersActive ? "nav-link active" : "nav-link"} href="/others" aria-current={othersActive ? "page" : undefined}>{t("Others", "Lainnya")}</Link>
       <button className="language-toggle" type="button" onClick={toggleLanguage} aria-label={language === "en" ? "Switch to Indonesian" : "Ganti ke bahasa Inggris"} title={language === "en" ? "Switch to Indonesian" : "Ganti ke bahasa Inggris"}>{language.toUpperCase()}</button>
     </nav>
-    <Link className="brand" href="/" aria-label="TopClean Premium"><Image className="brand-logo" src="/topclean-premium-logo.png" alt="" width={58} height={44} priority/><span className="brand-wordmark"><span className="brand-name">topclean</span><span className="brand-premium" aria-label="Premium"><span>P</span><span>R</span><span>E</span><span>M</span><span>I</span><span>U</span><span>M</span></span></span></Link>
+    <Link className="brand" href="/" aria-label="HomeClean Premium"><Image className="brand-logo" src="/homeclean-logo.png" alt="" width={58} height={44} priority/><span className="brand-wordmark"><span className="brand-name">homeclean</span><span className="brand-premium" aria-label="Premium"><span>P</span><span>R</span><span>E</span><span>M</span><span>I</span><span>U</span><span>M</span></span></span></Link>
   </header>;
 }

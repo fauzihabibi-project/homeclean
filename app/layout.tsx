@@ -9,7 +9,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "TopClean — A Cleaner Home, A Lighter Day",
+  title: "HomeClean — A Cleaner Home, A Lighter Day",
   description: "Professional, reliable home and apartment cleaning made simple.",
 };
 
