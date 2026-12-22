@@ -7,6 +7,11 @@ import ScrollReveal from "./scroll-reveal";
 import { useLanguage } from "./language";
 import { Fragment } from "react";
 import { WHATSAPP_URL, whatsappWithMessage } from "./contact-info";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   const { t } = useLanguage();
